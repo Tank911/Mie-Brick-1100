@@ -5,7 +5,9 @@
 
 # Mie
 <div align="center">
-**Part of [Brick 1100 Apps](https://github.com/Visnalize/brick-1100-apps)
+  
+**Part of [Brick 1100 Apps](https://github.com/Visnalize/brick-1100-apps)**
+
 </div>
 
 **Mie** is Tank 911 source code make all app for [Brick 1100](https://visnalize.com/brick1100/about)
